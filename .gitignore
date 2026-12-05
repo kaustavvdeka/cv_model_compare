@@ -1,0 +1,64 @@
+# Dataset (large image files)
+crop_dataset/
+
+# Trained model files & weights (heavy binaries)
+*.keras
+*.h5
+*.hdf5
+*.weights.h5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+*.tflite
+
+# Python cache, builds & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter & IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Logs & TensorBoard
+logs/
+*.log
+events.out.tfevents.*
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Environment variables & secrets
+.env
+.env.*
+
+# macOS & Windows
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
